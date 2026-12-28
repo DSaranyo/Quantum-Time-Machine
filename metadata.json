@@ -1,0 +1,6 @@
+{
+  "name": "Nightshade Labs",
+  "description": "Interactive 3-act Post-Quantum Cryptography exhibition booth exploring Harvest-Now Decrypt-Later attacks, Mosca's Rule, NIST PQC standards, and a live Quantum Time-Machine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
